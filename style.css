@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #2b7a9e; /* Фоновий колір, схожий на вашу презентацію */
+}
+
+.login-container {
+    background-color: #1e222d;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    width: 350px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.login-container h2 {
+    margin-bottom: 25px;
+    color: #3ba1ff;
+    font-size: 22px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #a0a5b1;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #2d3342;
+    background-color: #151821;
+    border-radius: 5px;
+    color: #ffffff;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #3ba1ff;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #1683ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #0b68d4;
+}
+
+.error-message {
+    color: #ff4d4d;
+    font-size: 13px;
+    margin-top: 15px;
+    min-height: 15px;
+}
